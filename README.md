@@ -197,13 +197,7 @@ Covers:
 * RDS restrictions
 * Bastion SSH access
 
----
 
-## 🧾 License
-
-MIT License
-
----
 
 ## ✨ Author
 
