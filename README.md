@@ -135,10 +135,8 @@ This project includes several userdata scripts for:
 Scripts are located in:
 
 ```
-bastion-userdata.sh
-bastion-userdata2.sh
 userdata-asg.sh
-userdata3.sh
+
 ```
 
 ---
