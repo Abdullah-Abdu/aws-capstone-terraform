@@ -22,19 +22,18 @@ variable "aws_instance_type_t3micro" {
   default     = "t3.micro"
 }
 
-variable "db_username" {
+variable "db_username1" {
   type = string
 }
 
-variable "db_password" {
+variable "db_password1" {
   type = string
 }
 
-variable "wp_password" {
+/* variable "wp_password" {
   type = string
-}
+} */
 
-variable "db_name" {
+variable "db_name1" {
   type    = string
-  default = "wordpressdb"
 }

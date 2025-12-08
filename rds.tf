@@ -7,13 +7,13 @@ resource "aws_db_subnet_group" "rds_subnet_group" {
 resource "aws_db_instance" "mysql" {
   allocated_storage      = "20"
   storage_type           = "gp2"
-  db_name                = var.db_name
+  db_name                = var.db_name1
   engine                 = "mariadb"
   engine_version         = "10.11.15"
   instance_class         = "db.t3.micro"
   identifier             = "rds-db-terraform"
-  username               = var.db_username
-  password               = var.db_password
+  username               = var.db_username1
+  password               = var.db_password1
   skip_final_snapshot    = true
   multi_az               = true
   storage_encrypted      = false

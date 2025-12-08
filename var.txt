@@ -1,0 +1,58 @@
+variable "region_us_west_2" {
+  type        = string
+  description = "value for the region"
+  default     = "us-west-2"
+}
+
+variable "aws_availability_zone_a" {
+  type        = string
+  description = "value for the availability zone"
+  default     = "us-west-2a"
+}
+
+variable "aws_availability_zone_b" {
+  type        = string
+  description = "value for the availability zone"
+  default     = "us-west-2b"
+}
+
+variable "aws_instance_type_t3micro" {
+  type        = string
+  description = "value for the instance type"
+  default     = "t3.micro"
+}
+
+variable "db_username" {
+  type = string
+  default = "wpuser"
+}
+
+variable "db_password" {
+  type = string
+  default = "password3141!"
+}
+
+/* variable "wp_password" {
+  type = string
+} */
+
+variable "db_name" {
+  type    = string
+  default = "wordpress"
+}
+
+variable "db_username1" {
+  type = string
+}
+
+variable "db_password1" {
+  type = string
+}
+
+/* variable "wp_password" {
+  type = string
+} */
+
+variable "db_name1" {
+  type    = string
+}

@@ -8,3 +8,11 @@ terraform.tfstate.backup
 secret.tfvars
 *.pem
 *.key
+
+.ignored_files/
+bastian-userdata3.sh
+bastian-userdata2.sh
+bastian-userdata.sh
+
+userdata2.sh
+userdata.sh
