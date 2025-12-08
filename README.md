@@ -22,6 +22,7 @@ This project demonstrates how to deploy a **production-grade, scalable, and secu
 ```
 ![AWS Architecture](architecture.png)
 ```
+<img width="901" height="594" alt="architecture" src="https://github.com/user-attachments/assets/24693e36-dc3f-45d6-8dea-e451e7cbb88a" />
 
 ---
 
