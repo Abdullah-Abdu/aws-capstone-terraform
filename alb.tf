@@ -23,7 +23,7 @@ resource "aws_lb_target_group" "capstone_tg" {
   target_type = "instance"
 
   health_check {
-    path                = "/"
+    path                = "/index.php"
     protocol            = "HTTP"
     port                = "traffic-port"
     matcher             = "200-399"
