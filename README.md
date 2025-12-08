@@ -20,7 +20,7 @@ This project demonstrates how to deploy a **production-grade, scalable, and secu
 *Add your architecture image below (replace the placeholder path).*
 
 ```
-![AWS Architecture](./architecture.png)
+![AWS Architecture](architecture.png)
 ```
 
 ---
