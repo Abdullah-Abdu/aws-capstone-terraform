@@ -1,6 +1,5 @@
 # Building a Scalable, Secure, and Highly Available AI Learning Website on AWS using Terraform
 
-*(The architecture visualization / diagram is shown just above this title.)*
 
 This project demonstrates how to deploy a **production-grade, scalable, and secure cloud architecture** for an AI Learning / WordPress-based platform using **AWS** and **Terraform**. The architecture includes:
 
@@ -17,11 +16,6 @@ This project demonstrates how to deploy a **production-grade, scalable, and secu
 
 ## 📌 Architecture Diagram
 
-*Add your architecture image below (replace the placeholder path).*
-
-```
-![AWS Architecture](architecture.png)
-```
 <img width="901" height="594" alt="architecture" src="https://github.com/user-attachments/assets/24693e36-dc3f-45d6-8dea-e451e7cbb88a" />
 
 ---
@@ -64,14 +58,13 @@ Each file is modularized for clarity and production readiness.
 
 ### **Security Best Practices**
 
-* Bastion host in public subnet for secure EC2 access.
 * Private subnets for application servers and database.
 * Security groups with principle of least privilege.
 
 ### **Scalability & Performance**
 
 * Auto scaling policies based on CPU.
-* Separate subnets for NAT, Public, and Private workloads.
+* Minimum Wordpress instance 2 and maximum 4
 
 ### **Database Reliability**
 
